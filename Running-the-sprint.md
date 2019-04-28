@@ -1,11 +1,32 @@
+# ~12 months before
+* Establish location and funding sources.
+* Create and update web pages to show past events in the past and new event as current.
+* Establish LOC and SOC.
+
+# ~5 months before
+* Release application form with about 2 months of space.
+** (Incorporate comments and ideas from last time when you do this.)
+* Set clear due date for application form.
+* Update web pages.
+* Advertise on mailing lists, twitter, and via friends.
+
+# ~4 months before
+* Send reminders about application form.
+
+# ~3 months before
+* Close applications.
+* Do final participant selection.
+
 # ~1 month before
+* Choose optional homework for participants and share the task list in some editable form (running notes document?)
 
 # ~1 week before
-* Create a pitch slide deck
+* Create a pitch slide deck and share it.
 
 # During
 
-* Create a running notes document and circulate
-* Create a daily check-in slide deck (presenters for each day add slides to the same document)
-* Create a wrap-up slide deck
-* Create or copy exit survey from previous year
+* Create a running notes document (if you didn't create it at the homework stage).
+* Circulate running-notes link (preferably short link) and encouragement to edit.
+* Create a daily check-in slide deck (presenters for each day add slides to the same document).
+* Create a wrap-up slide deck.
+* Create exit survey or copy exit survey from previous year.
