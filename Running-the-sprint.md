@@ -24,9 +24,16 @@
 * Create a pitch slide deck and share it.
 
 # During
-
 * Create a running notes document (if you didn't create it at the homework stage).
 * Circulate running-notes link (preferably short link) and encouragement to edit.
 * Create a daily check-in slide deck (presenters for each day add slides to the same document).
 * Create a wrap-up slide deck.
 * Create exit survey or copy exit survey from previous year.
+
+# ~1 week after
+* Freeze decks and notes to prevent further edits.
+* Make sure there are links to pitch, wrap-up, and running notes on the web pages.
+* Remind participants to thank the Sprint and advertise their Sprint-related publications.
+
+# ~1 month after
+* Update publication lists; stay on top of publications and acknowledgements.
