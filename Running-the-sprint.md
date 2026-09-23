@@ -5,6 +5,7 @@
 
 # ~5 months before
 * Release application form with about 2 months of space.
+** put demographics on a second page
 ** (Incorporate comments and ideas from last time when you do this.)
 * Set clear due date for application form.
 * Update web pages.
